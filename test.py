@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 df = pd.read_csv('Customers.csv')
 print(df.head())
 
-'''# 2.
+# 2.
 print(df.isnull().sum())
 
 # 3.
@@ -44,12 +44,9 @@ plt.show()
 
 # 9.
 x = df.drop_duplicates()
-print(x)'''
+print(x)
 
 # 10.
-#x = df.rename(columns = str.lower().str.replace(' ','_'))
-#print(x.columns)
-
 x = df.columns.str.lower().str.replace(' ','_')
 print(x)
 
